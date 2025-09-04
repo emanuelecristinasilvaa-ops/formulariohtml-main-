@@ -47,6 +47,7 @@
       const email = document.getElementById("email").value.trim();
       const senha = document.getElementById("senha").value.trim();
       const CPF = document.getElementById("CPF").value.trim();
+      const Telefone = document.getElementById("Telefone").value.trim();
     
 
       if (nome === "" || email === "" || senha === "") {
@@ -58,9 +59,10 @@
         alert("A senha deve ter pelo menos 6 caracteres.");
         return;
       }
-      if (CPF.length < ) 11{
+      if (CPF.length < 11) {
         alert("o seu cpf deve ter pelo menos 11 caracteres.");
         return;
+      }
 
       successMsg.style.display = "block";
       form.reset();
